@@ -1,10 +1,10 @@
-<h2 align="left">Hi 👋! I'm Yash Handa, a Python Developer & Data Scientist from India 🇮🇳</h2>
+<h2 align="left">Hi 👋! I'm Yash Handa, an Aspiring AI ML Engineer & Data Scientist from India 🇮🇳</h2>
 
 ---
 
 ### **🚀 About Me**
-- 🐍 **Python Enthusiast | Deep Learning Engineer | Data Scientist**  
-- 📚 **Currently working on Transformers in Deep Learning and Neural Networks**  
+- 🐍 **Python Engineer | Deep Learning | Data Science**  
+- 📚 **Currently working on Agentic AI systems**  
 - ⚡ **Exploring Large Language Models (LLMs) & Cloud Computing**  
 - 🎯 **Building innovative projects with Python, AI & Machine Learning**  
 
@@ -40,8 +40,8 @@ class YashHanda:
     def __init__(self):
         self.name = "Yash Handa"
         self.role = "Python Developer | Data Scientist"
-        self.languages = ["Python", "SQL", "C++", "Java","HTML5", "CSS3"]
-        self.tools = ["TensorFlow", "PostgreSQL", "Streamlit", "Flask"]
+        self.languages = ["Python", "SQL", "C++", "Java"]
+        self.tools = ["PyTorch", "PostgreSQL", "Streamlit", "Flask"]
         self.exploration = ["Sequence Modeling", "Pre-training & Fine-tuning", "Neural Network Optimization"]
         self.interests = ["Blockchain", "Deep Learning", "Neural Networks", "Backend Development"]
         self.challenge = "From Scratch to Production: Designing, Training & Deploying a Transformer"
