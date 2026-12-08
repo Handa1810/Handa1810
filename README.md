@@ -1,6 +1,6 @@
 <h2 align="left">Hi 👋, I'm Yash Handa</h2>
 
-AI/ML engineer working on **LLM post-training, evaluation and RAG**, based in Delhi, India.
+AI/ML engineer working on **LLM post-training, evaluation and RAG**, based in Gurugram, India.
 
 🌐 **Portfolio:** [handa1810.github.io/My-Portfolio](https://handa1810.github.io/My-Portfolio/)  
 📄 **Résumé:** [download PDF](https://handa1810.github.io/My-Portfolio/Yash_Handa_Resume.pdf)
